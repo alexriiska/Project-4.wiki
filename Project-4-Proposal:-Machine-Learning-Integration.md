@@ -1,10 +1,10 @@
-# Project 4 - Machine Learning Integration
+###  Project 4 - Machine Learning Integration
 GROUP # 4 TEAM MEMBERS: Nikki Dao, Laurane Gerber, Alex Riska, Victoria Sandoval, Yuntian Xue
  
-# PROJECT GOAL:
+###  PROJECT GOAL:
 Using Machine Learning Model to predict the risk of cardiovascular disease to diagnose and assist treatment.
 
-# PROCESS:
+###  PROCESS:
 1. Find data sources:
 * Kaggle: https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
  
